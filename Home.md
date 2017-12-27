@@ -1,6 +1,6 @@
 # Configuration
 
-Some temporary text
+Some temporary text 123
 
 ```ruby
 Vimeo.config do |config|

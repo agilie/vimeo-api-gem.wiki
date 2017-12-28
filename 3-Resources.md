@@ -22,3 +22,5 @@ Vimeo.resource.delete("/channels/#{channel_id}")
 ```
 
 ## Working with resources
+
+Description of current resources ideology 
